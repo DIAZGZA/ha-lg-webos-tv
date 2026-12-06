@@ -1,0 +1,267 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "El dispositivo ya está configurado",
+      "already_in_progress": "La configuración ya está en curso",
+      "reauth_successful": "La reautenticación se ha realizado correctamente",
+      "reconfigure_successful": "La reconfiguración se ha realizado correctamente",
+      "wrong_device": "El dispositivo configurado no coincide con el que se ha encontrado en este nombre de host o dirección IP."
+    },
+    "error": {
+      "cannot_connect": "No se ha podido conectar. Enciende el televisor y vuelve a intentarlo.",
+      "error_pairing": "No se ha podido emparejar. Asegúrate de aceptar la solicitud de emparejamiento en el televisor y vuelve a intentarlo."
+    },
+    "flow_title": "{name}",
+    "step": {
+      "pairing": {
+        "description": "Selecciona **Enviar** y acepta la solicitud de emparejamiento en el televisor.",
+        "title": "Emparejamiento de LG webOS TV"
+      },
+      "reauth_confirm": {
+        "description": "El televisor ya no acepta la clave de emparejamiento. Selecciona **Enviar** y acepta la nueva solicitud de emparejamiento en el televisor.",
+        "title": "Volver a emparejar LG webOS TV"
+      },
+      "reconfigure": {
+        "data": {
+          "host": "Host"
+        },
+        "data_description": {
+          "host": "Nombre de host o dirección IP de tu LG webOS TV."
+        }
+      },
+      "user": {
+        "data": {
+          "host": "Host"
+        },
+        "data_description": {
+          "host": "Nombre de host o dirección IP de tu LG webOS TV."
+        },
+        "description": "Enciende el televisor, rellena el campo del host y selecciona **Enviar**",
+        "title": "Conectar con tu LG webOS TV"
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "reboot": {
+        "name": "Reiniciar"
+      },
+      "turn_screen_off": {
+        "name": "Apagar la pantalla"
+      },
+      "turn_screen_on": {
+        "name": "Encender la pantalla"
+      }
+    },
+    "notify": {
+      "notify": {
+        "name": "Notificaciones"
+      }
+    },
+    "number": {
+      "backlight": {
+        "name": "Retroiluminación"
+      },
+      "brightness": {
+        "name": "Brillo"
+      },
+      "color": {
+        "name": "Color"
+      },
+      "color_temperature": {
+        "name": "Temperatura del color"
+      },
+      "contrast": {
+        "name": "Contraste"
+      },
+      "sharpness": {
+        "name": "Nitidez"
+      }
+    },
+    "remote": {
+      "remote": {
+        "name": "Mando a distancia"
+      }
+    },
+    "select": {
+      "channel": {
+        "name": "Canal"
+      },
+      "picture_mode": {
+        "name": "Modo de imagen"
+      },
+      "sound_output": {
+        "name": "Salida de sonido"
+      }
+    },
+    "sensor": {
+      "current_app": {
+        "name": "Aplicación actual"
+      },
+      "current_channel": {
+        "name": "Canal actual"
+      },
+      "power_state": {
+        "name": "Estado de encendido"
+      },
+      "volume": {
+        "name": "Volumen"
+      }
+    },
+    "switch": {
+      "gsr": {
+        "name": "GSR"
+      },
+      "tpc": {
+        "name": "TPC"
+      }
+    }
+  },
+  "exceptions": {
+    "auth_failed": {
+      "message": "No se ha podido emparejar el dispositivo {device}. Asegúrate de aceptar la solicitud de emparejamiento en el televisor."
+    },
+    "channel_not_found": {
+      "message": "No se ha encontrado el canal {channel} en la lista de canales."
+    },
+    "communication_error": {
+      "message": "Error de comunicación al ejecutar {func} en el dispositivo {name}: {error}"
+    },
+    "device_off": {
+      "message": "Error al ejecutar {func} en el dispositivo {name}: el dispositivo está apagado y no se puede controlar."
+    },
+    "device_unavailable": {
+      "message": "No se ha podido conectar con el dispositivo {device}. Enciende el televisor o configura su dirección MAC en las opciones de la integración para poder activarlo de forma remota."
+    },
+    "invalid_mac": {
+      "message": "Dirección MAC no válida. Usa el formato aa:bb:cc:dd:ee:ff."
+    },
+    "notify_communication_error": {
+      "message": "Error de comunicación al enviar una notificación al dispositivo {name}: {error}"
+    },
+    "notify_device_off": {
+      "message": "Error al enviar una notificación al dispositivo {name}: el dispositivo está apagado y no se puede controlar."
+    },
+    "notify_icon_not_found": {
+      "message": "No se ha encontrado el icono {icon_path} al enviar una notificación al dispositivo {name}"
+    },
+    "notify_icon_path_not_allowed": {
+      "message": "La ruta del icono {icon_path} no está permitida."
+    },
+    "screenshot_path_not_allowed": {
+      "message": "La ruta de la captura de pantalla {filename} no está permitida."
+    },
+    "screenshot_write_failed": {
+      "message": "No se ha podido guardar la captura de pantalla en {path}."
+    },
+    "source_not_found": {
+      "message": "No se ha encontrado la fuente {source} en la lista de fuentes de {name}."
+    },
+    "unknown_button": {
+      "message": "Se desconoce el botón {button}."
+    }
+  },
+  "options": {
+    "error": {
+      "cannot_connect": "No se ha podido establecer la conexión. Enciende el televisor e inténtalo de nuevo.",
+      "error_pairing": "No se ha podido completar el emparejamiento. Acepta la solicitud de emparejamiento en el televisor e inténtalo de nuevo.",
+      "invalid_mac": "La dirección MAC no es válida. Usa el formato aa:bb:cc:dd:ee:ff."
+    },
+    "step": {
+      "init": {
+        "data": {
+          "mac": "Dirección MAC",
+          "sources": "Lista de fuentes",
+          "soundbar_volume": "Experimental: control del volumen de la barra de sonido mediante pulsaciones de teclas",
+          "soundbar_step_interval_ms": "Intervalo entre pulsaciones de la barra de sonido (ms)",
+          "soundbar_extra_down_presses": "Pulsaciones adicionales de bajar volumen al calibrar",
+          "soundbar_max_steps": "Pasos de volumen de la barra de sonido (de 0 al máximo)"
+        },
+        "data_description": {
+          "mac": "Dirección MAC del televisor, que se utiliza para enviar paquetes Wake-on-LAN y encenderlo. Normalmente se detecta automáticamente; configúrala manualmente solo si no puedes encender el televisor, por ejemplo, si estaba apagado durante la configuración.",
+          "sources": "Lista de fuentes que se mostrarán en el reproductor multimedia",
+          "soundbar_volume": "Desactivado de forma predeterminada. Si la salida de sonido del televisor está configurada como ARC, óptica o altavoz externo, el televisor no puede leer ni ajustar el volumen de la barra de sonido. Al activarlo, cuando se ajusta el volumen del reproductor multimedia, se pulsa bajar volumen hasta que la barra llega al mínimo y, después, subir volumen hasta alcanzar el nivel deseado. El nivel mostrado es una estimación y dejará de ser preciso si se usa el mando de la propia barra de sonido.",
+          "soundbar_step_interval_ms": "Tiempo entre pulsaciones. Si se envían más rápido de lo que la barra de sonido puede procesarlas, se pierden algunas. En una LG SN4 se perdían pasos con intervalos de 220 a 240 ms y se procesaban correctamente a partir de 267 ms.",
+          "soundbar_extra_down_presses": "Se suma al nivel estimado durante la calibración para que la barra de sonido llegue igualmente al mínimo si el nivel estimado es demasiado alto. Cada pulsación adicional añade un intervalo a cada cambio de volumen.",
+          "soundbar_max_steps": "Número de pasos de volumen de la barra de sonido. El control deslizante asigna el rango de 0 a 100 % a los valores de 0 a este número. Las barras de sonido LG usan 40 pasos."
+        },
+        "description": "Selecciona las fuentes que se mostrarán para este televisor. Configura la dirección MAC solo si no se ha podido encender automáticamente. Las opciones de la barra de sonido son experimentales.",
+        "title": "Opciones de LG WebOS TV (bscpylgtv)"
+      }
+    }
+  },
+  "services": {
+    "button": {
+      "description": "Envía una pulsación de botón del mando al televisor.",
+      "fields": {
+        "button": {
+          "description": "Nombre del botón que se va a pulsar. Algunos valores válidos son LEFT, RIGHT, UP, DOWN, HOME, BACK, ENTER, MENU, EXIT, INFO, DASH, ASTERISK, CC, MUTE, VOLUMEUP, VOLUMEDOWN, CHANNELUP, CHANNELDOWN, PLAY, PAUSE, STOP, RED, GREEN, BLUE, YELLOW, POWER, 0-9 y los comandos especiales del puntero/IME CLICK, MOVE, SCROLL y TEXT.",
+          "name": "Botón"
+        }
+      },
+      "name": "Botón"
+    },
+    "command": {
+      "description": "Envía un comando SSAP sin procesar al televisor.",
+      "fields": {
+        "command": {
+          "description": "Punto de acceso SSAP al que llamar, por ejemplo, system.launcher/open.",
+          "name": "Comando"
+        },
+        "payload": {
+          "description": "Carga útil opcional para enviar al punto de acceso en forma de pares clave-valor.",
+          "name": "Carga útil"
+        }
+      },
+      "name": "Comando"
+    },
+    "launch_app": {
+      "description": "Abre una aplicación en el televisor.",
+      "fields": {
+        "app_id": {
+          "description": "Aplicación que se va a abrir, por ejemplo, com.webos.app.youtube o netflix.",
+          "name": "ID de la aplicación"
+        },
+        "params": {
+          "description": "Parámetros opcionales que se pasarán a la aplicación, como el contenido que se quiere abrir directamente.",
+          "name": "Parámetros"
+        }
+      },
+      "name": "Abrir aplicación"
+    },
+    "select_sound_output": {
+      "description": "Cambia la salida de sonido del televisor.",
+      "fields": {
+        "sound_output": {
+          "description": "Nombre de la salida de sonido a la que se cambiará, por ejemplo, tv_speaker, external_arc o bt_soundbar.",
+          "name": "Salida de sonido"
+        }
+      },
+      "name": "Seleccionar salida de sonido"
+    },
+    "set_settings": {
+      "description": "Escribe la configuración mediante la API de ajustes del televisor (opción avanzada para usuarios expertos).",
+      "fields": {
+        "category": {
+          "description": "Categoría de ajustes, por ejemplo, picture.",
+          "name": "Categoría"
+        },
+        "settings": {
+          "description": "Pares clave-valor de los ajustes que se van a escribir, por ejemplo, backlight: 50.",
+          "name": "Ajustes"
+        }
+      },
+      "name": "Configurar ajustes"
+    },
+    "take_screenshot": {
+      "description": "Hace una captura de la pantalla actual del televisor.",
+      "fields": {
+        "filename": {
+          "description": "Ruta opcional donde guardar la captura de pantalla en formato JPEG. Debe apuntar a una ubicación permitida, como el directorio de medios. No uses el directorio www: Home Assistant lo publica. Si no se indica ninguna ruta, la imagen se devuelve en base64 en la respuesta del servicio.",
+          "name": "Nombre de archivo"
+        }
+      },
+      "name": "Hacer captura de pantalla"
+    }
+  }
+}
